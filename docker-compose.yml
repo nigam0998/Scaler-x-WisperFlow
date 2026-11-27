@@ -1,0 +1,18 @@
+services:
+  hisabbol:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hisabbol-app
+    ports:
+      - "3000:3000"
+    volumes:
+      - hisabbol-data:/data
+    environment:
+      - NODE_ENV=production
+      - DB_PATH=/data
+    restart: unless-stopped
+
+volumes:
+  hisabbol-data:
+    driver: local

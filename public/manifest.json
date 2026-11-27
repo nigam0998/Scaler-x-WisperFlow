@@ -1,0 +1,10 @@
+{
+  "name": "HisabBol",
+  "short_name": "HisabBol",
+  "description": "Voice-first digital accounting assistant for Indian shopkeepers",
+  "icons": [],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#fafafa"
+}
