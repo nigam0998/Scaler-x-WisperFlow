@@ -216,4 +216,4 @@ docker compose down
 
 ## License
 
-Built for the Scaler Hackathon. Open-source for educational and evaluation purposes.
+Built for the Scaler Hackathon.
