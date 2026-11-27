@@ -114,11 +114,17 @@ No external API keys, paid services, or cloud dependencies are required for core
 
 ## Screenshots
 
-Screenshots can be added to a `screenshots/` directory after running the application locally.
+### Dashboard
+![HisabBol Dashboard](screenshots/dashboard.png)
 
-- `screenshots/dashboard.png` -- Financial overview and recent activity
-- `screenshots/voice.png` -- Voice-to-ledger assistant with confirmation flow
-- `screenshots/customers.png` -- Customer directory and individual ledger
+### Voice Assistant
+![HisabBol Voice Assistant](screenshots/voice.png)
+
+### Customers
+![HisabBol Customers](screenshots/customers.png)
+
+### Business Reports
+![HisabBol Reports](screenshots/reports.png)
 
 ---
 
